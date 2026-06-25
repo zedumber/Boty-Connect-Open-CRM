@@ -1,0 +1,17 @@
+.env
+.idea/
+.vscode/
+
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+
+frontend/.env
+frontend/.nuxt/
+frontend/.output/
+frontend/node_modules/
+
+*.log
+.DS_Store

@@ -1,0 +1,8 @@
+.env
+.git
+.idea
+.nuxt
+.output
+.vscode
+node_modules
+npm-debug.log*
