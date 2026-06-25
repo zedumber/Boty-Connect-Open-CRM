@@ -1,6 +1,14 @@
 <?php
 
 return [
+    'boty_connect' => [
+        'base_url' => env(
+            'BOTYCONNECT_BASE_URL',
+            'https://api.botyconnect.com/api/v1/botyconnect'
+        ),
+        'timeout' => (int) env('BOTYCONNECT_TIMEOUT', 30),
+        'webhook_tolerance' => (int) env('BOTYCONNECT_WEBHOOK_TOLERANCE', 300),
+    ],
 
     /*
     |--------------------------------------------------------------------------

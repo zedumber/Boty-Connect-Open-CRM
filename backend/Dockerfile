@@ -7,9 +7,10 @@ RUN apt-get update \
         curl \
         git \
         libicu-dev \
+        libsqlite3-dev \
         libzip-dev \
         unzip \
-    && docker-php-ext-install bcmath intl pcntl pdo_mysql zip \
+    && docker-php-ext-install bcmath intl pcntl pdo_mysql pdo_sqlite zip \
     && pecl install redis \
     && docker-php-ext-enable redis \
     && rm -rf /var/lib/apt/lists/*
